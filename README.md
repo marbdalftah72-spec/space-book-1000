@@ -11,7 +11,7 @@ Software project by Ammar Studio.
 
 ![Space Book 1000 repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=space-book-1000&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
 
 ## Overview
 
